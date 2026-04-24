@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<!--
+README / EDIT GUIDE
+Files:
+- index.html: page structure and content sections.
+- style.css: all visual styling, spacing, colors, and responsive layout.
+- script.js: smooth-scroll enhancement, sticky-nav behavior, FAQ toggles, and year auto-update.
+
+Where to replace images:
+- Hero background image: .hero in style.css (search: HERO IMAGE PLACEHOLDER).
+- Rental card images: <img> tags in #rentals cards below.
+- Gallery images: <img> tags in #gallery below.
+
+Where to change contact info:
+- Phone links/text: search "417-592-0300" in this file.
+- Email links/text: search "austiyou@gmail.com" in this file.
+
+Where to edit inventory:
+- Rental cards in #rentals (names, make/model placeholders, descriptions, features).
+
+Where to edit pricing and policies:
+- #pricing section for rates/deposit.
+- #faq section for policy language.
+- .legal-note and footer disclaimer content for legal updates.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aqua Monkeys Aquatic Rentals offers luxury jet ski rentals at Grand Lake, Oklahoma and surrounding lake areas. Call or text to reserve today."
+    />
+    <title>Aqua Monkeys Aquatic Rentals | Luxury Jet Ski Rentals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <nav class="container nav" aria-label="Main navigation">
+        <a href="#home" class="brand">Aqua Monkeys <span>Aquatic Rentals</span></a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rentals">Rentals</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow">Grand Lake, Oklahoma</p>
+          <h1>Luxury Jet Ski Rentals at Grand Lake</h1>
+          <p class="hero-subheadline">
+            Premium jet ski rentals. Fast. Clean. Ready for the water. Starting at
+            <strong>$500/day per jet ski</strong>.
+          </p>
+          <div class="hero-cta-group">
+            <a class="btn btn-primary" href="tel:+14175920300">Call / Text Now</a>
+            <a class="btn btn-secondary" href="#contact">Book Now</a>
+          </div>
+          <ul class="hero-trust-list">
+            <li>Delivery available</li>
+            <li>Life jackets included</li>
+            <li>Local premium service</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="rentals">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Featured Rentals</p>
+            <h2>Choose Your Jet Ski</h2>
+            <p>Built for elevated lake days with high-performance handling and comfort.</p>
+          </div>
+
+          <div class="grid cards-grid">
+            <!-- INVENTORY: Update each card with your year/make/model once finalized. -->
+            <article class="card rental-card">
+              <img src="https://images.unsplash.com/photo-1563578135607-a7b3f6476a2a?auto=format&fit=crop&w=1200&q=80" alt="Jet Ski 1 on open water placeholder image" />
+              <div class="card-body">
+                <h3>Jet Ski 1</h3>
+                <p class="muted">Year / Make / Model: <em>Placeholder details</em></p>
+                <p>
+                  Built for premium lake days, Jet Ski 1 delivers speed, comfort, and a
+                  smooth ride for a high-end rental experience.
+                </p>
+                <p class="price">$500/day</p>
+                <div class="tags"><span>High Performance</span><span>Luxury Ride</span><span>Fast</span></div>
+                <a class="btn btn-primary btn-full" href="#contact">Reserve This Jet Ski</a>
+              </div>
+            </article>
+
+            <article class="card rental-card">
+              <img src="https://images.unsplash.com/photo-1606330032474-7c35868f9ca3?auto=format&fit=crop&w=1200&q=80" alt="Jet Ski 2 side profile placeholder image" />
+              <div class="card-body">
+                <h3>Jet Ski 2</h3>
+                <p class="muted">Year / Make / Model: <em>Placeholder details</em></p>
+                <p>
+                  Engineered for confident performance and upscale comfort, Jet Ski 2 is ideal
+                  for clients who want a strong, refined ride.
+                </p>
+                <p class="price">$500/day</p>
+                <div class="tags"><span>High Performance</span><span>Luxury Ride</span><span>Fast</span></div>
+                <a class="btn btn-primary btn-full" href="#contact">Reserve This Jet Ski</a>
+              </div>
+            </article>
+
+            <article class="card rental-card">
+              <img src="https://images.unsplash.com/photo-1564951434112-64d74cc2a2d7?auto=format&fit=crop&w=1200&q=80" alt="Jet Ski 3 lifestyle lake placeholder image" />
+              <div class="card-body">
+                <h3>Jet Ski 3</h3>
+                <p class="muted">Year / Make / Model: <em>Placeholder details</em></p>
+                <p>
+                  Jet Ski 3 pairs responsive power with clean styling, offering a premium
+                  rental option for unforgettable lake weekends.
+                </p>
+                <p class="price">$500/day</p>
+                <div class="tags"><span>High Performance</span><span>Luxury Ride</span><span>Fast</span></div>
+                <a class="btn btn-primary btn-full" href="#contact">Reserve This Jet Ski</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pricing">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Pricing</p>
+            <h2>Simple, Premium, Transparent</h2>
+          </div>
+          <!-- PRICING: Update these values when pricing or policies change. -->
+          <div class="pricing-card card">
+            <p class="pricing-main"><strong>$500/day</strong> per jet ski</p>
+            <ul>
+              <li><strong>Deposit required:</strong> $250 per jet ski</li>
+              <li><strong>Delivery:</strong> Fee varies by location</li>
+              <li><strong>Fuel:</strong> Customer responsibility</li>
+              <li><strong>Life jackets:</strong> Included</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">How It Works</p>
+            <h2>Fast Booking in Four Steps</h2>
+          </div>
+          <ol class="steps-grid">
+            <li class="card"><span>1</span><h3>Choose your jet ski</h3><p>Select the best ride for your lake day.</p></li>
+            <li class="card"><span>2</span><h3>Call/text or request online</h3><p>Contact us by phone or submit the booking form.</p></li>
+            <li class="card"><span>3</span><h3>Confirm details</h3><p>We finalize date, lake, and delivery logistics.</p></li>
+            <li class="card"><span>4</span><h3>Show up and ride</h3><p>Arrive ready with valid ID and signed waiver.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="why-us">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Why Choose Us</p>
+            <h2>Your Premium Local Rental Option</h2>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit"><h3>Premium Experience</h3><p>High-end, clean rentals designed for elevated lake days.</p></div>
+            <div class="benefit"><h3>Powerful Performance</h3><p>Fast, responsive jet skis built for confidence on the water.</p></div>
+            <div class="benefit"><h3>Delivery Available</h3><p>Coverage across Grand Lake and surrounding areas, with flexible delivery.</p></div>
+            <div class="benefit"><h3>Simple Reservations</h3><p>Call, text, or submit a form for a fast, clear booking process.</p></div>
+            <div class="benefit"><h3>Local Service</h3><p>Lake-focused support from a local Oklahoma rental provider.</p></div>
+            <div class="benefit"><h3>Life Jackets Included</h3><p>Essential safety gear is included with every rental.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="service-area">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Service Area</p>
+            <h2>Grand Lake and Beyond</h2>
+            <p>
+              Aqua Monkeys Aquatic Rentals primarily serves Grand Lake, Oklahoma and nearby
+              lake communities, with service reach extending toward Lake of the Ozarks
+              depending on scheduling and logistics. Delivery fees vary by location.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Gallery</p>
+            <h2>Premium Lake Lifestyle</h2>
+          </div>
+          <!-- IMAGES: Replace these placeholders with your real photos when ready. -->
+          <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1596311883935-7420f5f7f9c7?auto=format&fit=crop&w=1200&q=80" alt="Jet ski on the water placeholder" />
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80" alt="Jet ski side view placeholder" />
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Premium lifestyle lake scene placeholder" />
+            <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=1200&q=80" alt="Dock or launch area placeholder" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2>Rental Policies & Common Questions</h2>
+          </div>
+          <div class="faq-list">
+            <details><summary>How much does it cost to rent a jet ski?</summary><p>$500 per day per jet ski.</p></details>
+            <details><summary>Is there a deposit?</summary><p>Yes, a $250 deposit is required per jet ski.</p></details>
+            <details><summary>What is your cancellation policy?</summary><p>Cancellations must be made at least 48 hours before the reservation time or the deposit is non-refundable.</p></details>
+            <details><summary>Is fuel included?</summary><p>No, fuel is the customer’s responsibility.</p></details>
+            <details><summary>Are life jackets included?</summary><p>Yes, life jackets are included.</p></details>
+            <details><summary>Is there a minimum age to rent?</summary><p>Yes, renters must be 21 or older.</p></details>
+            <details><summary>What do I need to rent?</summary><p>Valid ID, signed waiver, and payment/deposit.</p></details>
+            <details><summary>What happens if the jet ski is damaged?</summary><p>Renter is financially responsible for damage occurring during the rental period, as outlined in the signed rental agreement.</p></details>
+            <details><summary>Do you deliver?</summary><p>Yes, delivery is available depending on location. Delivery fees vary by location.</p></details>
+            <details><summary>Can I call or text to reserve?</summary><p>Yes.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow">Contact / Booking</p>
+            <h2>Ready to reserve your ride?</h2>
+            <p>Call, text, or send a booking request today.</p>
+            <ul class="contact-list">
+              <li><strong>Phone:</strong> <a href="tel:+14175920300">417-592-0300</a></li>
+              <li><strong>Email:</strong> <a href="mailto:austiyou@gmail.com">austiyou@gmail.com</a></li>
+              <li><strong>Booking:</strong> Tell us your date, lake, and preferred jet ski.</li>
+            </ul>
+            <div class="legal-note">
+              Subject to availability. Waiver and valid ID required before rental. Delivery availability
+              depends on location. Pricing and policies may be updated.
+            </div>
+          </div>
+
+          <form class="card contact-form" action="#" method="post">
+            <!-- FORM INTEGRATION: Replace action="#" with your Formspree or form backend endpoint. -->
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" required />
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="date">Desired Date</label>
+            <input id="date" name="date" type="date" required />
+
+            <label for="location">Desired Lake / Location</label>
+            <input id="location" name="location" type="text" required />
+
+            <label for="jetSki">Jet Ski Selection</label>
+            <select id="jetSki" name="jetSki" required>
+              <option value="">Select an option</option>
+              <option>Jet Ski 1</option>
+              <option>Jet Ski 2</option>
+              <option>Jet Ski 3</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Add any details about your trip, group size, or preferred delivery location."></textarea>
+
+            <button class="btn btn-primary" type="submit">Submit Booking Request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">Aqua Monkeys Aquatic Rentals</p>
+          <p><a href="tel:+14175920300">417-592-0300</a> · <a href="mailto:austiyou@gmail.com">austiyou@gmail.com</a></p>
+          <p class="copyright">© <span id="year"></span> Aqua Monkeys Aquatic Rentals. All rights reserved.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rentals">Rentals</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
